@@ -1,4 +1,4 @@
-# VisionMaster 爱普生六轴机器手双相机纠偏抓取
+# VisionMaster 双相机纠偏抓取（爱普生六轴机器人）
 
 上相机定位取料，下相机在抓取后复拍，补偿工件的 X、Y 位置偏差和 U 角度偏差。视觉流程由 VisionMaster 执行，爱普生六轴机器人的控制程序在 Epson RC+ 中用 SPEL+ 编写，两端通过 TCP 通信。
 
