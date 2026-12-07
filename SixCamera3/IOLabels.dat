@@ -1,0 +1,159 @@
+ENVT0100,LM:2026/01/27 02:52:30:932,DS:0000002305,CS:07014,MA:D8-C4-97-3D-D5-8B,EI:           
+sRCVersion="7.5.1"
+InputBitLabels {
+	nNumberOfLabels=13
+	Label1 {
+		nBit=8
+		sLabel="Clamp_Closed"
+		sDescription=""
+	}
+	Label2 {
+		nBit=9
+		sLabel="XiZui_Sensor"
+		sDescription=""
+	}
+	Label3 {
+		nBit=10
+		sLabel="JiaZhua_Sensor"
+		sDescription=""
+	}
+	Label4 {
+		nBit=11
+		sLabel="Pen_Sensor"
+		sDescription=""
+	}
+	Label5 {
+		nBit=12
+		sLabel="PenZui_Sensor"
+		sDescription=""
+	}
+	Label6 {
+		nBit=512
+		sLabel="Red_Ready"
+		sDescription=""
+	}
+	Label7 {
+		nBit=513
+		sLabel="Red_Back_OK"
+		sDescription=""
+	}
+	Label8 {
+		nBit=514
+		sLabel="Blue_Ready"
+		sDescription=""
+	}
+	Label9 {
+		nBit=515
+		sLabel="Blue_Back_OK"
+		sDescription=""
+	}
+	Label10 {
+		nBit=516
+		sLabel="Fixed_OK"
+		sDescription=""
+	}
+	Label11 {
+		nBit=517
+		sLabel="Release_OK"
+		sDescription=""
+	}
+	Label12 {
+		nBit=518
+		sLabel="Turntable_Can_Put"
+		sDescription=""
+	}
+	Label13 {
+		nBit=519
+		sLabel="CNV_Sensor"
+		sDescription=""
+	}
+}
+InputByteLabels {
+	nNumberOfLabels=0
+}
+InputWordLabels {
+	nNumberOfLabels=0
+}
+OutputBitLabels {
+	nNumberOfLabels=12
+	Label1 {
+		nBit=8
+		sLabel="Quick_Change"
+		sDescription=""
+	}
+	Label2 {
+		nBit=9
+		sLabel="Suc"
+		sDescription=""
+	}
+	Label3 {
+		nBit=10
+		sLabel="Clamp_Open"
+		sDescription=""
+	}
+	Label4 {
+		nBit=11
+		sLabel="Clamp_Close"
+		sDescription=""
+	}
+	Label5 {
+		nBit=512
+		sLabel="Need_Red"
+		sDescription=""
+	}
+	Label6 {
+		nBit=513
+		sLabel="Red_Back"
+		sDescription=""
+	}
+	Label7 {
+		nBit=514
+		sLabel="Need_Blue"
+		sDescription=""
+	}
+	Label8 {
+		nBit=515
+		sLabel="Blue_Back"
+		sDescription=""
+	}
+	Label9 {
+		nBit=516
+		sLabel="Need_Fix"
+		sDescription=""
+	}
+	Label10 {
+		nBit=517
+		sLabel="Need_Release"
+		sDescription=""
+	}
+	Label11 {
+		nBit=518
+		sLabel="Turntable_Put_OK"
+		sDescription=""
+	}
+	Label12 {
+		nBit=519
+		sLabel="Line_Find_Next"
+		sDescription=""
+	}
+}
+OutputByteLabels {
+	nNumberOfLabels=0
+}
+OutputWordLabels {
+	nNumberOfLabels=0
+}
+MemoryBitLabels {
+	nNumberOfLabels=1
+	Label1 {
+		nBit=0
+		sLabel="Mem_Changing"
+		sDescription=""
+	}
+}
+MemoryByteLabels {
+	nNumberOfLabels=0
+}
+MemoryWordLabels {
+	nNumberOfLabels=0
+}

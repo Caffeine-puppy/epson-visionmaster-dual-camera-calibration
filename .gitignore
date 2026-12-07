@@ -1,0 +1,6 @@
+# Epson RC+ 备份与编译产物
+*.bak
+*.obj
+
+# Windows 缩略图缓存
+Thumbs.db

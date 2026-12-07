@@ -1,0 +1,6 @@
+# 保留 Epson RC+ 工程的原始换行和文件校验信息
+SixCamera3/** -text
+
+README.md text eol=lf
+.gitignore text eol=lf
+.gitattributes text eol=lf
